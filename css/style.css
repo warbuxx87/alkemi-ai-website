@@ -19,7 +19,7 @@
 @import url(ionicons.min.css);
 @import url(bootstrap.min.css);
 @import url(animate.css);
-@import url(photoswipe.css);
+/* @import url(photoswipe.css); */
 @import url(default-skin/default-skin.css);
 @import url(jquery.mCustomScrollbar.css);
 @import url(vegas.css);
@@ -27,7 +27,7 @@
 @import url("https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700");
 @import url("https://fonts.googleapis.com/css?family=Raleway:300,400,500,700");
 /*
-* http://meyerweb.com/eric/tools/css/reset/ 
+* http://meyerweb.com/eric/tools/css/reset/
 * v2.0 | 20110126
 * License: none (public domain)
 */
@@ -1977,7 +1977,7 @@ canvas#canvasbg {
   h2.text-intro {
     font-size: 18px;
   }
-  
+
   h2.content {
     color: green;
   }
