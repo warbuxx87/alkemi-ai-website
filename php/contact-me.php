@@ -1,5 +1,20 @@
 <?php
 
+    use PHPMailer\PHPMailer\PHPMailer;
+    require 'vendor/autoload.php';
+    $mail = new PHPMailer;
+    $mail->isSMTP();
+    $mail->SMTPDebug = 0;
+    $mail->Host = 'smtp.gmail.com';
+    $mail->Port = 587;
+    $mail->SMTPSecure = 'tls';
+    $mail->SMTPAuth = true;
+    $mail->Username = "hello@alkemi.ai";
+    $mail->Password = "W@ralk101217";
+    $mail->setFrom('hello@alkemi.ai', 'Alkemi Website Contact');
+    //$mail->addReplyTo('replyto@example.com', 'First Last');
+    $mail->addAddress('hello@alkemi.ai', 'Alkemi Team');
+
 if($_POST) {
 
     $to_Email = "hello@alkemi.ai"; // Write your email here
@@ -41,20 +56,6 @@ if($_POST) {
         die($output);
     }
    
-    use PHPMailer\PHPMailer\PHPMailer;
-    require 'vendor/autoload.php';
-    $mail = new PHPMailer;
-    $mail->isSMTP();
-    $mail->SMTPDebug = 0;
-    $mail->Host = 'smtp.gmail.com';
-    $mail->Port = 587;
-    $mail->SMTPSecure = 'tls';
-    $mail->SMTPAuth = true;
-    $mail->Username = "hello@alkemi.ai";
-    $mail->Password = "W@ralk101217";
-    $mail->setFrom('hello@alkemi.ai', 'Alkemi Website Contact');
-    //$mail->addReplyTo('replyto@example.com', 'First Last');
-    $mail->addAddress('hello@alkemi.ai', 'Alkemi Team');
     $mail->Subject = $_POST["userSubject"];
     $mail->msgHTML(
 		        'You have received a new message from <strong>'.$_POST["userName"].'</strong><br/><br/>'. "\r\n" .
