@@ -2102,16 +2102,16 @@ i.red{
 
 a:hover{
     text-decoration:none;
-    color:#519548;
+    color:#fff;
 }
 
 .img-box a:hover li{
 	border-color: #fff;
-	color: #578da9;
+	color: #fff;
 }
 
 a{
-    color:#578da9;
+    color:#fff;
 }
 .img-box:hover:after{
 	opacity: 1;
