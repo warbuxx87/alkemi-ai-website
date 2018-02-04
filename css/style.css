@@ -614,6 +614,17 @@ sup {
   width: 100%;
   margin: 6rem 0;
 }
+
+
+#right-side .content span.separator-2 {
+  display: block;
+  height: 2px;
+  background: #f2f3f7;
+  width: 100%;
+  margin: 2rem 0 6rem 0 ;
+}
+
+
 #right-side .content .photo-line figure {
   padding: 0;
   margin: 0 15px 3rem;
@@ -2026,7 +2037,7 @@ canvas#canvasbg {
 }
 
 .profile{
-	margin-top: 25px;
+	margin-top: 12px;
 }
 .profile h1{
 	font-weight: normal;
@@ -2047,7 +2058,7 @@ canvas#canvasbg {
 .profile .img-box:after{
 	content:"";
 	opacity: 0;
-	background-color: rgba(93, 145, 169, 0.50);
+	background-color: rgba(93, 145, 169, 0.75);
 	position: absolute;
 	right: 0;
 	left: 0;
@@ -2075,7 +2086,7 @@ canvas#canvasbg {
 	width: 30px;
     height: 30px;
     text-align: center;
-    border: 1px solid #578da9;
+    border: 1px solid #fff;
     margin: 2px;
     padding: 5px;
 	display: inline-block;
@@ -2089,11 +2100,11 @@ canvas#canvasbg {
 }
 
 a{
-    color:#578da9;
+    color:#fff;
 }
 
 i.red{
-    color:#578da9;
+    color:#fff;
 }
 
 .wallet {
@@ -2129,3 +2140,4 @@ a{
     -moz-transition: all 0.5s ease-in-out 0s;
     transition: all 0.5s ease-in-out 0s;
 }
+
