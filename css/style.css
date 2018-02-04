@@ -2047,7 +2047,7 @@ canvas#canvasbg {
 .profile .img-box:after{
 	content:"";
 	opacity: 0;
-	background-color: rgba(0, 0, 0, 0.65);
+	background-color: rgba(93, 145, 169, 0.50);
 	position: absolute;
 	right: 0;
 	left: 0;
