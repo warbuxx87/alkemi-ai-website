@@ -186,9 +186,9 @@ body {
   -moz-osx-font-smoothing: grayscale;
   font-weight: normal;
   font-style: normal;
-  font-size: 1.4rem;
-  line-height: 1.8;
-  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  font-weight: 300;
   letter-spacing: 0;
   position: absolute;
   height: 100%;
@@ -260,10 +260,10 @@ em, i {
 p {
   font-family: "Open Sans", "Helvetica Neue", "Lucida Grande", Arial, Verdana, sans-serif;
   margin: 0;
-  font-size: 1.4rem;
-  line-height: 1.8;
-  color: #777777;
-  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: #666666;
+  font-weight: 300;
 }
 
 p.text-intro {
@@ -294,23 +294,25 @@ h1 {
 }
 
 h2 {
-  font-size: 2.8rem;
+  font-size: 3rem;
+  letter-spacing: 1.5px;
 
 }
 
 h3 {
-  font-size: 2.8rem;
+  font-size: 3rem;
   margin-bottom: 20px !important;
+  letter-spacing: 1.5px;
 }
 
 h4 {
-  font-size: 1.8rem;
+  font-size: 2rem;
 }
 
 h5 {
-  font-size: 1.7rem;
+  font-size: 1.9rem;
   font-weight: 500 !important;
-  padding-top: 35px;
+  padding-top: 40px;
 }
 
 h6 {
@@ -1430,8 +1432,8 @@ sup {
   font-weight: 400;
   outline: medium none;
   padding: 1.6rem 3rem;
-  font-size: 1.4rem;
-  line-height: 1.4;
+  font-size: 1.5rem;
+  line-height: 1.5;
   height: auto;
   width: 100%;
   color: #000000;
@@ -2073,7 +2075,7 @@ canvas#canvasbg {
 	font-weight: lighter;
 	margin-top: 5px;
 	color: #777777 !important;
-	
+	letter-spacing: 0px !important;
 }
 .profile .img-box{
 	opacity: 1;
@@ -2234,7 +2236,7 @@ a{
 }
 
 .logo-box {
-	max-width: 320px;
+	max-width: 350px;
 	margin-left: 15px;
-	margin-bottom: 50px;
+	margin-bottom: 60px;
 }
