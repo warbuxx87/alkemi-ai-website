@@ -186,7 +186,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
   font-weight: normal;
   font-style: normal;
-  font-size: 1.5rem;
+  font-size: 1.6rem;
   line-height: 1.5;
   font-weight: 300;
   letter-spacing: 0;
@@ -260,7 +260,7 @@ em, i {
 p {
   font-family: "Open Sans", "Helvetica Neue", "Lucida Grande", Arial, Verdana, sans-serif;
   margin: 0;
-  font-size: 1.5rem;
+  font-size: 1.6rem;
   line-height: 1.5;
   color: #666666;
   font-weight: 300;
@@ -1788,6 +1788,10 @@ canvas#canvasbg {
     margin: 0 auto;
     max-width: 50%;
   }
+  
+  .logo-box {
+    display: none;
+  }
 
   .outer-home {
     position: relative;
@@ -1928,7 +1932,7 @@ canvas#canvasbg {
   }
 
   p.text-intro {
-    font-size: 1.5rem;
+    font-size: 1.6rem;
   }
 
   .light-btn {
