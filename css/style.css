@@ -262,7 +262,7 @@ p {
   margin: 0;
   font-size: 1.4rem;
   line-height: 1.8;
-  color: #666666;
+  color: #777777;
   font-weight: 400;
 }
 
@@ -308,7 +308,9 @@ h4 {
 }
 
 h5 {
-  font-size: 1.6rem;
+  font-size: 1.7rem;
+  font-weight: 500 !important;
+  padding-top: 35px;
 }
 
 h6 {
@@ -326,6 +328,7 @@ sup {
   position: relative;
   top: -0.5em;
 }
+
 
 .clear {
   clear: both;
@@ -631,6 +634,14 @@ sup {
   width: 100%;
   margin: 0 0 4rem 0 ;
 }
+
+#right-side .content span.separator-4 {
+  display: block;
+  height: 2px;
+  background: #f2f3f7;
+  width: 100%;
+  margin: 0 0 10px 0 ;
+}  
 
 .spacer {
 	height: 65px;
@@ -2061,6 +2072,8 @@ canvas#canvasbg {
 	font-size: 12px;
 	font-weight: lighter;
 	margin-top: 5px;
+	color: #777777 !important;
+	
 }
 .profile .img-box{
 	opacity: 1;
@@ -2154,7 +2167,8 @@ a{
     transition: all 0.5s ease-in-out 0s;
 }
  .center-block {
-	 padding: 15px
+	 padding: 15px;
+	 max-width: 90%;
  }
  
  .bottom-home2 {
@@ -2218,3 +2232,4 @@ a{
 .social-icons2 a:hover i {
   color: blue;
 }
+
