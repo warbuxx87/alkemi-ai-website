@@ -1884,6 +1884,12 @@ canvas#canvasbg {
     max-width: 70%;
     min-width: 60%;
   }
+  
+  .center-block {
+	 padding: 15px 0 0 0 !important;
+	 max-width: 100% !important;
+ }
+
 
   .action-btn {
     max-width: 70%;
@@ -2087,6 +2093,13 @@ canvas#canvasbg {
 	opacity: 1;
 	display: block;
 	position: relative;
+}
+
+.img-content{
+	
+	display: block;
+	position: relative;
+	padding-top:30px;
 }
 
 .profile .img-box:after{
