@@ -2139,16 +2139,16 @@ i.red{
 
 a:hover{
     text-decoration:none;
-    color:#fff;
+    color:#ffffff;
 }
 
 .img-box a:hover li{
-	border-color: #fff;
+	border-color: #ffffff;
 	color: #fff;
 }
 
 a{
-    color:#fff;
+    color:#ffffff;
 }
 .img-box:hover:after{
 	opacity: 1;
@@ -2158,7 +2158,7 @@ a{
 }
 
 .img-box a{
-	color:#fff;
+	color:#ffffff;
 }
 
 .profile .img-box:after, .img-box ul, .img-box ul li{
