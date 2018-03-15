@@ -60,6 +60,7 @@ $(window).load(function() {
 
 	window.Intercom("boot", {
 		app_id: "zqpkozoz",
+		alignment: 'left',
 		custom_launcher_selector: '#open-more-info'
 	});
 
