@@ -59,10 +59,10 @@ $(window).load(function() {
 	//Intercom
 
 	window.Intercom("boot", {
-		app_id: "zqpkozoz"
+		app_id: "zqpkozoz",
+		custom_launcher_selector: '#open-more-info'
 	});
 
-	window.Intercom("update");
 
 	// End Intercom
 
