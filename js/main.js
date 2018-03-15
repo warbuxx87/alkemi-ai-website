@@ -62,6 +62,8 @@ $(window).load(function() {
 		app_id: "zqpkozoz"
 	});
 
+	window.Intercom("update");
+
 	// End Intercom
 
 });
