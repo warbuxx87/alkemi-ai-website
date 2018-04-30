@@ -91,7 +91,7 @@ else if ($captcha_success->success==true) {
   // ERROR DURING THE VALIDATION
   }
 
-}
+}}
 
 
 
