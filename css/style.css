@@ -1120,7 +1120,7 @@ sup {
   font-size: 3.5rem;
 }
 .dialog .dialog-inner {
-  padding: 90px 70px;
+  padding: 70px 70px;
   overflow: hidden;
 }
 .dialog .dialog-inner::before {
@@ -1181,6 +1181,7 @@ sup {
   -ms-transition: all 0.2s ease-in-out;
   -o-transition: all 0.2s ease-in-out;
   transition: all 0.2s ease-in-out;
+  margin-bottom: 10px;
 }
 #subscribe #notifyMe .form-group .form-control:hover, #subscribe #notifyMe .form-group .form-control:focus {
   box-shadow: none;
@@ -2087,7 +2088,7 @@ canvas#canvasbg {
 	font-weight: lighter;
 	margin-top: 5px;
 	color: #777777 !important;
-	letter-spacing: 0px !important;
+	letter-spacing: 0px !important;	
 }
 .profile .img-box{
 	opacity: 1;
@@ -2258,4 +2259,15 @@ a{
 	max-width: 350px;
 	margin-left: 15px;
 	margin-bottom: 60px;
+}
+@media only screen and (max-width: 410px) {
+	.profile {
+		min-height: 241px !important;
+	}
+}
+@media only screen and (max-width: 320px) {
+	.profile {
+		min-height: inherit !important;
+		display: contents;
+	}
 }
